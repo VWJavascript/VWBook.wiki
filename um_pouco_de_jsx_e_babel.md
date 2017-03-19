@@ -1,10 +1,10 @@
 # Um pouco de jsx e babel
 
-Já subimos a nossa aplicação, configurou o ambiente, falamos do Node.js e do npm. Também usamos o create-react-app para criar a nossa aplicação. Mas antes de começarmos a modificar o Hello World, vamos rever o que foi gerado, para não termos a impressão de que tudo foi criado magicamente.
+Já subimos a nossa aplicação, configurou o ambiente, falamos do **Node.js** e do **npm**. Também usamos o **create-react-app** para criar a nossa aplicação. Mas antes de começarmos a modificar o Hello World, vamos rever o que foi gerado, para não termos a impressão de que tudo foi criado magicamente.
 
-Com o comando npm start vamos subir a aplicação. Ao usarmos o create-react-app, ele trouxe um servidor simples que subiu o nosso HTML rapidamente. Desta forma, tornou-se possível acessá-lo usando uma porta.
+Com o comando **npm start** vamos subir a aplicação. Ao usarmos o **create-react-app**, ele trouxe um servidor simples que subiu o nosso HTML rapidamente. Desta forma, tornou-se possível acessá-lo usando uma porta.
 
-Outro ponto é que quando rodamos o npm start, ele executara um comando. Quando criamos um projeto que rodará dentro do Node e usa o npm, automaticamente, será gerado um arquivo chamado package.json que terá as explicações do seu projeto.
+Outro ponto é que quando rodamos o **npm start**, ele executara um comando. Quando criamos um projeto que rodará dentro do Node e usa o npm, automaticamente, será gerado um arquivo chamado **package.json** que terá as explicações do seu projeto.
 
 ```json
 {
@@ -30,13 +30,13 @@ Outro ponto é que quando rodamos o npm start, ele executara um comando. Quando 
 }
 ```
 
-Temos o nome do projeto, a versão, as dependências que declaramos do projeto. Iremos analisar uma propriedade do arquivo chamada scripts e dentro, uma que chama start. Quando executarmos npm start no Terminal, ele deve executar o comando react-scripts start.
+Temos o nome do projeto, a versão, as dependências que declaramos do projeto. Iremos analisar uma propriedade do arquivo chamada **scripts** e dentro, uma que chama **start**. Quando executarmos **npm start** no Terminal, ele deve executar o comando **react-scripts start**.
 
-O create-react-app criou a pasta node_modules e podemos ver que uma grande quantidade de itens foi configurado.
+O **create-react-app** criou a pasta **node_modules** e podemos ver que uma grande quantidade de itens foi configurado.
 
 ![image](https://cloud.githubusercontent.com/assets/14116020/24083097/b8467e6a-0caf-11e7-956e-f2b02e6dec2b.png)
 
-Dentro da pasta da pasta react-script, encontraremos a bin, que quando selecionada, veremos react-scripts.js. O arquivo executará os comandos necessários para o create-react-app, podemos ver que ele chamará o node.
+Dentro da pasta da pasta **react-script**, encontraremos a bin, que quando selecionada, veremos **react-scripts.js**. O arquivo executará os comandos necessários para o **create-react-app**, podemos ver que ele chamará o node.
 
 ```js
 var result = spawn.sync(
@@ -46,7 +46,7 @@ var result = spawn.sync(
 );
 ```
 
-Outro ponto que você deve observar está no arquivo index.js.
+Outro ponto que você deve observar está no arquivo **index.js**.
 
 ```js
 ReactDOM.render(
@@ -55,13 +55,13 @@ ReactDOM.render(
 );
 ```
 
-A linha <App /> é uma marcação XML, que se fosse simplesmente declarado no código JS não seria válido.
+A linha **<App />** é uma marcação XML, que se fosse simplesmente declarado no código JS não seria válido.
 
-Com o React, nós escrevemos uma linguagem escrita sobre JS. Nós utilizamos a linguagem JSX que nos permite usar marcações XML.
+Com o **React**, nós escrevemos uma linguagem escrita sobre JS. Nós utilizamos a linguagem **JSX** que nos permite usar marcações XML.
 
 ![image](https://cloud.githubusercontent.com/assets/14116020/24083103/d3ab0d10-0caf-11e7-8d5c-e161f10c15c1.png)
 
-Porém, o seguinte trecho do App.jstambém não seria válido dentro de um componente do React.
+Porém, o seguinte trecho do **App.js** também não seria válido dentro de um componente do React.
 
 ```html
 <div className="App">
@@ -77,18 +77,17 @@ Porém, o seguinte trecho do App.jstambém não seria válido dentro de um compo
 
 Precisamos conseguir transformar este código não válido, para outro em JS que seja aceito.
 
-
 ![image](https://cloud.githubusercontent.com/assets/14116020/24083110/ebf3781c-0caf-11e7-89c4-079379dde50d.png)
 
-O Babel que está é instalado juntamente com o create-react-app é o Babel, um compilador (ou um transpiler) de código fonte JavaScript.
+O **Babel** que está é instalado juntamente com o **create-react-app** é um compilador (ou um transpiler) de código fonte JavaScript.
 
-Neste caso, ele pegará um código escrito com ECMAScript 6, que ainda só é exportada pelo Node.js, e irá suportar a sintaxe inválida do JS. Precisaremos usar o Babel, no entanto, na última versão do mesmo, ele vem puro. Isto significa que se você quer que as chamadas do JSX sejam convertidas em de React, precisaremos de um plugin do React chamado JSX transform. No site, vemos o exemplo de uma entrada e saída de um código:
+Neste caso, ele pegará um código escrito com **ECMAScript 6**, que ainda só é exportada pelo **Node.js**, e irá suportar a sintaxe inválida do JS. Precisaremos usar o **Babel**, no entanto, na última versão do mesmo, ele vem puro. Isto significa que se você quer que as chamadas do **JSX** sejam convertidas em de **React**, precisaremos de um plugin do React chamado **JSX transform**. No site, vemos o exemplo de uma entrada e saída de um código:
 
 ![image](https://cloud.githubusercontent.com/assets/14116020/24083113/f67df316-0caf-11e7-823e-311dcbb7deeb.png)
 
 Seria desanimador ter que escrever este código.
 
-O Babel também nos ajudará a escrever classes, usando herança, graças aos imports da versão mais nova do JS.
+O **Babel** também nos ajudará a escrever classes, usando herança, graças aos imports da versão mais nova do JS.
 
 ```js
 import React, { Component } from 'react';
@@ -115,7 +114,7 @@ export default App;
 
 Nós podemos declarar uma biblioteca e importar os módulos expostos por esta. Todas estas features não funcionariam automaticamente dentro do Node.
 
-Vamos conhecer a utilidade de outro plugin do Babel: ES2015 preset.
+Vamos conhecer a utilidade de outro plugin do Babel: **ES2015 preset**.
 
 ![image](https://cloud.githubusercontent.com/assets/14116020/24083117/0cfe7c14-0cb0-11e7-8c6a-2a4159359683.png)
 
@@ -125,7 +124,7 @@ Com ele, podemos fazer diversas conversões para versões antigas do JS. Este é
 
 Observe que ele apontou a falha de compilação no console.
 
-Apenas esses benefícios já fariam valer a pena usar o create-react-app, porém, mais adiante conheceremos outros benefícios. Veremos como o seguintes imports serão suportados:
+Apenas esses benefícios já fariam valer a pena usar o **create-react-app**, porém, mais adiante conheceremos outros benefícios. Veremos como o seguintes imports serão suportados:
 
 ```js
 import logo from './logo.svg';
