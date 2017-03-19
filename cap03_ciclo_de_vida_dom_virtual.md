@@ -115,5 +115,3 @@ No nosso código, onde nós concatenamos elementos do nosso DOM? Quando carregam
 Nós apenas retornamos vários **React Elements**, e em um determinado ponto, nós estamos concatenando um código dinâmico que também irá gerar vários elementos do próprio React.
 
 Porém, no nosso caso, o código não mudará. O que será alterado é o estado. Sempre que o **setState()** for chamado, o React invocará a função **render()**. Costumamos dizer que não manipulamos os elementos com o React, nós declaramos como queremos que um trecho de HTML se comporte. Então, o React será responsável pela manipulação em função das suas invocações do **setState**. Esta é uma informação super importante. Nós declaramos um comportamento, e o estado do componente indicará o que o React deverá fazer. Ele invocará o **render()** novamente, será aplicado um novo estado no seu componente, talvez seja gerado um novo **Virtual DOM**. Logo, ele irá aplicar as aplicações na página.
-
-Meu objetivo era aprofundar mais nestes detalhes.
