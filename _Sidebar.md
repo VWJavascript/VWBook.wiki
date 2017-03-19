@@ -1,4 +1,5 @@
 # React
 
 * [Cap01 - Criando e configurando o projeto](home)
-* [Cap02 -  Definindo a estrutura do html do cadastro de autor](cap02)
+* [Cap02 - Definindo a estrutura do html do cadastro de autor](cap02)
+* [Cap03 - Consumindo a API e dando vida a nossa listagem](cap03)
