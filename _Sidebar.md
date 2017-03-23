@@ -6,3 +6,4 @@
 * [Cap04 - Cadastrando novos autores e atualização de componentes](cap04)
 * [Cap05 - Isolando os componentes do Autor e melhorando a comunicação entre eles](cap05)
 * [Cap06 - React Router e o suporte a navegação](cap06)
+* [Cap07 - Cadastro de um livro e uma revisão geral](cap07)
