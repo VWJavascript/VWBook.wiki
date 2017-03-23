@@ -5,3 +5,4 @@
 * [Cap03 - Consumindo a API e dando vida a nossa listagem](cap03)
 * [Cap04 - Cadastrando novos autores e atualização de componentes](cap04)
 * [Cap05 - Isolando os componentes do Autor e melhorando a comunicação entre eles](cap05)
+* [Cap06 - React Router e o suporte a navegação](cap06)
